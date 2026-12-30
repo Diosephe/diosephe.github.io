@@ -48,6 +48,21 @@ window.PORTFOLIO_DATA = {
       },
       tags: ['Python', 'OOP', 'CRUD', 'unittest'],
       url: 'https://github.com/Diosephe/agenda-contactos-poo'
+    },
+    {
+      number: '05',
+      category: 'investigacion',
+      eyebrow: { es: 'ECONOMETRÍA APLICADA', en: 'APPLIED ECONOMETRICS' },
+      title: {
+        es: 'Evaluación de una cuenta digital para pymes',
+        en: 'Evaluation of a digital account for small businesses'
+      },
+      description: {
+        es: 'Análisis en Stata de empleo y tramos de ventas con datos del SII y aperturas de cuentas simuladas.',
+        en: 'Stata analysis of employment and sales brackets using Chilean tax data and simulated account openings.'
+      },
+      tags: ['Stata', 'Python', 'AIPW', 'CSDID'],
+      url: 'https://github.com/Diosephe/evaluaci-n-cuenta-digital'
     }
   ],
   documents: [
