@@ -10,8 +10,8 @@ window.PORTFOLIO_DATA = {
       eyebrow: { es: 'INVESTIGACIÓN / TESIS DE MAGÍSTER', en: 'RESEARCH / MASTER’S THESIS' },
       title: { es: 'Subsidios al transporte público', en: 'Public transport subsidies' },
       description: {
-        es: 'Modelo de elección discreta nested logit con congestión, efecto Mohring y heterogeneidad socioeconómica. Simulación de políticas de subsidio, escenarios contrafactuales y evaluación de bienestar. Repositorio con código MATLAB y Stata.',
-        en: 'A nested logit discrete-choice model with congestion, the Mohring effect and socioeconomic heterogeneity. Subsidy policy simulations, counterfactual scenarios and welfare analysis. Repository with MATLAB and Stata code.'
+        es: 'Comparé el bienestar social simulado con subsidios a la operación de buses, tarifas diferenciadas y una política mixta frente a una referencia con 65 % de subsidio a la operación.',
+        en: 'I simulated social welfare under bus operating subsidies, differentiated fares and a combined policy, using a 65% operating subsidy as the reference.'
       },
       tags: ['MATLAB', 'Stata', 'Nested logit', 'Simulation'],
       url: 'https://github.com/Diosephe/tesis-subsidios-transporte'
@@ -21,8 +21,8 @@ window.PORTFOLIO_DATA = {
       eyebrow: { es: 'PROYECTO FORMATIVO / ECONOMÍA', en: 'COURSE PROJECT / ECONOMICS' },
       title: { es: 'Atlas de indicadores económicos (WDI)', en: 'World Development Indicators atlas' },
       description: {
-        es: 'Panel país-año 2010–2023 con indicadores del Banco Mundial. Limpieza, análisis exploratorio y regresión OLS para estudiar el PIB per cápita.',
-        en: 'A 2010–2023 country-year panel using World Bank indicators. Data preparation, exploratory analysis and OLS regression focused on GDP per capita.'
+        es: 'La regresión del logaritmo del PIB per cápita obtuvo un R² de 0,849 en prueba. El modelo usó 2.441 observaciones completas del panel WDI 2010–2023.',
+        en: 'The regression for log GDP per capita achieved a test R² of 0.849, using 2,441 complete observations from the 2010–2023 WDI panel.'
       },
       tags: ['Python', 'Jupyter', 'EDA', 'OLS'],
       url: 'https://github.com/Diosephe/wdi-atlas-economy'
@@ -32,8 +32,8 @@ window.PORTFOLIO_DATA = {
       eyebrow: { es: 'PROYECTO FORMATIVO / ESTADÍSTICA', en: 'COURSE PROJECT / STATISTICS' },
       title: { es: 'Inferencia estadística con ENCAVI', en: 'Statistical inference using ENCAVI' },
       description: {
-        es: 'Análisis de datos ENCAVI 2023–2024 para jóvenes de 18 a 29 años: probabilidad, teorema central del límite, intervalos de confianza y pruebas de hipótesis.',
-        en: 'Analysis of Chilean ENCAVI 2023–2024 data for adults aged 18–29: probability, the central limit theorem, confidence intervals and hypothesis tests.'
+        es: 'En 2.054 jóvenes, el promedio fue de 3,33 comidas diarias. La prueba entre actividad física y categoría de comidas no detectó una asociación significativa (p = 0,193).',
+        en: 'Among 2,054 young adults, the mean was 3.33 meals per day. The test found no statistically significant association between physical activity and meal-frequency category (p = 0.193).'
       },
       tags: ['Python', 'Inference', 'LaTeX', 'ENCAVI'],
       url: 'https://github.com/Diosephe/inferencias-encavi-2023-2024'
@@ -43,8 +43,8 @@ window.PORTFOLIO_DATA = {
       eyebrow: { es: 'EJERCICIO DE PROGRAMACIÓN / PYTHON', en: 'PROGRAMMING PROJECT / PYTHON' },
       title: { es: 'Agenda de contactos con POO', en: 'Object-oriented contacts manager' },
       description: {
-        es: 'Aplicación de consola en Python para gestionar contactos mediante programación orientada a objetos, validaciones, operaciones CRUD y pruebas unitarias.',
-        en: 'A Python console application for managing contacts using object-oriented programming, input validation, CRUD operations and unit tests.'
+        es: 'Agenda de consola en Python para guardar y buscar contactos. Las tres pruebas documentadas cubren el alta y las búsquedas por nombre y por teléfono.',
+        en: 'A Python console application for managing contacts. Three documented tests cover adding contacts and searching by name or phone number.'
       },
       tags: ['Python', 'OOP', 'CRUD', 'unittest'],
       url: 'https://github.com/Diosephe/agenda-contactos-poo'
@@ -58,8 +58,8 @@ window.PORTFOLIO_DATA = {
         en: 'Evaluation of a digital account for small businesses'
       },
       description: {
-        es: 'Análisis en Stata de empleo y tramos de ventas con datos del SII y aperturas de cuentas simuladas.',
-        en: 'Stata analysis of employment and sales brackets using Chilean tax data and simulated account openings.'
+        es: 'Usé datos de 6.000 empresas del SII y aperturas simuladas. Los seis intervalos del 95 % de apertura y seguimiento para empleo y tramo de ventas incluyen cero.',
+        en: 'Using tax records for 6,000 firms and simulated openings, all six 95% intervals at opening and follow-up for employment and sales brackets included zero.'
       },
       tags: ['Stata', 'Python', 'AIPW', 'CSDID'],
       url: 'https://github.com/Diosephe/evaluaci-n-cuenta-digital'
@@ -70,21 +70,21 @@ window.PORTFOLIO_DATA = {
       type: {es: 'INFORME / ANÁLISIS ECONÓMICO', en: 'REPORT / ECONOMIC ANALYSIS'},
       title: {es: 'Informe del proyecto WDI', en: 'WDI project report'},
       description: {
-        es: 'Material e informe técnico del análisis exploratorio de indicadores económicos. El enlace lleva a una carpeta pública del repositorio, no a un PDF directo.',
-        en: 'Report and supporting materials for the exploratory analysis of economic indicators. The link opens a public repository folder, not a direct PDF.'
+        es: 'Informe con la preparación del panel WDI, los resultados de la regresión y los gráficos de diagnóstico.',
+        en: 'Report on the WDI panel, regression results and diagnostic plots.'
       },
-      format: {es: 'CARPETA EN GITHUB', en: 'GITHUB FOLDER'},
-      url: 'https://github.com/Diosephe/wdi-atlas-economy/tree/main/report'
+      format: {es: 'PDF EN GITHUB', en: 'PDF ON GITHUB'},
+      url: 'https://github.com/Diosephe/wdi-atlas-economy/blob/main/report/Reporte_de_resultados.pdf'
     },
     {
       type: {es: 'INFORME / INFERENCIA ESTADÍSTICA', en: 'REPORT / STATISTICAL INFERENCE'},
       title: {es: 'Informe de inferencia ENCAVI', en: 'ENCAVI statistical inference report'},
       description: {
-        es: 'Informe y material reproducible del estudio con ENCAVI 2023–2024. El enlace lleva a una carpeta pública del repositorio.',
-        en: 'Report and reproducible materials for the ENCAVI 2023–2024 study. The link opens a public repository folder.'
+        es: 'Informe con las estimaciones, la tabla de contingencia y las pruebas sobre actividad física y comidas diarias.',
+        en: 'Report with estimates, the contingency table and tests on physical activity and meal frequency.'
       },
-      format: {es: 'CARPETA EN GITHUB', en: 'GITHUB FOLDER'},
-      url: 'https://github.com/Diosephe/inferencias-encavi-2023-2024/tree/main/informe'
+      format: {es: 'PDF EN GITHUB', en: 'PDF ON GITHUB'},
+      url: 'https://github.com/Diosephe/inferencias-encavi-2023-2024/blob/main/informe/informe_5.pdf'
     }
   ]
 };
