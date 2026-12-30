@@ -10,11 +10,11 @@ window.PORTFOLIO_DATA = {
       eyebrow: { es: 'INVESTIGACIÓN / TESIS DE MAGÍSTER', en: 'RESEARCH / MASTER’S THESIS' },
       title: { es: 'Subsidios al transporte público', en: 'Public transport subsidies' },
       description: {
-        es: 'Comparé el bienestar social simulado con subsidios a la operación de buses, tarifas diferenciadas y una política mixta frente a una referencia con 65 % de subsidio a la operación.',
-        en: 'I simulated social welfare under bus operating subsidies, differentiated fares and a combined policy, using a 65% operating subsidy as the reference.'
+        es: 'En un corredor simulado de Buenos Aires, con un subsidio operativo del 65 %, diferenciar las tarifas por ingreso y horario elevó el bienestar social a cerca de siete veces el del escenario con tarifa uniforme.',
+        en: 'In a simulated Buenos Aires corridor with a 65% operating subsidy, varying fares by income and time of day yielded nearly seven times the welfare of the uniform-fare scenario.'
       },
       tags: ['MATLAB', 'Stata', 'Nested logit', 'Simulation'],
-      url: 'https://github.com/Diosephe/tesis-subsidios-transporte'
+      url: 'https://github.com/Diosephe/tesis-subsidios-transporte#resultados-de-bienestar'
     },
     {
       number: '02', category: 'datos',
